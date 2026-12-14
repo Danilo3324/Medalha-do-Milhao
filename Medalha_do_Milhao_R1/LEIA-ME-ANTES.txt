@@ -1,0 +1,48 @@
+MEDALHA DO MILHÃO — R$ 1 PARA A HISTÓRIA
+Projeto Android nativo — versão 1.0.0
+
+O QUE ESTÁ INCLUÍDO
+- Projeto Android Studio com Kotlin e Jetpack Compose.
+- Tela principal temática em roxo, preto e dourado.
+- Medalha desenhada no próprio app, com número 1 em destaque.
+- Animação de inclinação em dois eixos e movimento por arraste do dedo.
+- Certificado simbólico alternável.
+- Compartilhamento pelo menu nativo do Android.
+- Ícone e nome do aplicativo.
+
+COMO COMPILAR
+1. Em um computador, instale o Android Studio: https://developer.android.com/studio
+2. Extraia este ZIP.
+3. No Android Studio, clique em Open e selecione a pasta Medalha_do_Milhao_R1.
+4. Aguarde o Gradle sincronizar e baixar as dependências.
+5. Conecte um Android com depuração USB ou use um emulador.
+6. Clique em Run para testar.
+
+GERAR ARQUIVO PARA GOOGLE PLAY
+1. No Android Studio, abra Build > Generate Signed Bundle / APK.
+2. Selecione Android App Bundle (AAB).
+3. Crie uma nova chave de assinatura (keystore) e guarde-a em local seguro.
+4. Conclua a geração do AAB.
+5. Envie o AAB pelo Google Play Console.
+
+IMPORTANTE
+- Este ZIP contém o código-fonte e a configuração do projeto, não um APK/AAB já compilado.
+- É necessário Android Studio/Gradle e conexão com a internet na primeira sincronização.
+- A chave de assinatura é criada pelo proprietário durante a geração do pacote e NÃO deve ser compartilhada.
+- O app não contém compra dentro do aplicativo. Para cobrar pelo download, configure o app como pago no Play Console e defina o preço no Brasil.
+- Confirme a disponibilidade da faixa de R$ 1,00 e as taxas aplicáveis no Play Console.
+- O Google Play pode reprovar apps com funcionalidade ou conteúdo insuficientes; aprovação não é garantida.
+- Antes de publicar, revise as políticas atuais, a classificação indicativa, os dados de segurança e os materiais da ficha da loja.
+
+
+COMPILAR PELO GITHUB (SEM ANDROID STUDIO NO CELULAR)
+1. Crie um repositório no GitHub com o nome MedalhaDoMilhao.
+2. Envie para o repositório todos os arquivos e pastas deste projeto, incluindo a pasta oculta .github.
+3. Abra a aba Actions do repositório.
+4. Se aparecer a confirmação inicial, permita executar os workflows.
+5. Selecione "Compilar aplicativo Android" e toque em Run workflow (ou aguarde a compilação após enviar os arquivos).
+6. Quando terminar com sucesso, abra a execução e baixe o artefato "medalha-do-milhao-build".
+7. Dentro dele estarão o APK de teste e o AAB de lançamento.
+
+NOTA SOBRE PUBLICAÇÃO
+O APK de teste é adequado para instalar e experimentar. O AAB gerado por este fluxo ainda não está assinado com uma chave própria de publicação; não o envie como versão final à Play Store. Para publicar, será necessário configurar uma chave de assinatura privada no GitHub Actions ou assinar o AAB localmente. Nunca compartilhe sua chave privada ou senha.

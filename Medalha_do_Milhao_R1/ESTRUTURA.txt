@@ -1,0 +1,11 @@
+Medalha_do_Milhao_R1/
+  settings.gradle.kts
+  build.gradle.kts
+  gradle.properties
+  app/
+    build.gradle.kts
+    src/main/
+      AndroidManifest.xml
+      java/com/medalhadomilhao/app/MainActivity.kt
+      res/values/strings.xml
+      res/drawable/ic_medal.xml
